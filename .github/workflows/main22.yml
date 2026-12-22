@@ -3,13 +3,13 @@ name: Daily_22
 
 on:
   # push: 
-#     workflow_dispatch:
+    workflow_dispatch:
 
 
-  schedule: 
+  # schedule: 
 
 
-        - cron: '35 5 * * *'
+  #       - cron: '35 5 * * *'
 env:
     TOKEN1: ${{ secrets.TOKEN1 }}
     TOKEN2: ${{ secrets.TOKEN2 }}
